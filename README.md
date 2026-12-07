@@ -1,33 +1,39 @@
 # Prism AI Website
 
-A static HTML, CSS, and JavaScript website for the Prism AI research and writing workspace.
+**Static landing page and browser workspace preview for Prism AI.**
 
-## Run locally
+Built with semantic HTML, CSS, and vanilla JavaScript so you can inspect the landing page, sign-in view, and workspace layout with zero build step.
 
-No package installation or build step is required. Serve this folder with any static web server, then open the local URL. For example, with Python installed:
+[Main Prism AI Repo](https://github.com/prismai-labs/Prism-Ai) · [Prism AI Labs Docs](https://github.com/prismai-labs/prism-docs) · [Prism Web Workspace (`pr`)](https://github.com/prismai-labs/pr)
 
-```bash
-python -m http.server 8000
-```
-
-Open `http://localhost:8000`. Opening the HTML files directly may work, but a local HTTP server is more reliable for browser APIs and navigation.
+---
 
 ## Pages
 
-- `index.html` - landing page
-- `login.html` - demo sign-in page
-- `workspace.html` - demo workspace
+| File | Purpose |
+| --- | --- |
+| `index.html` | Primary landing page and product overview |
+| `login.html` | Interactive demo sign-in screen |
+| `workspace.html` | Interactive browser workspace preview |
+| `banner.svg` | Header brand artwork |
+
+## Quick Start
+
+No dependencies or build tools are required. Serve the repository root over HTTP:
+
+```bash
+git clone https://github.com/akahn30/prism-ai-website.git
+cd prism-ai-website
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000` in your browser.
 
 ## Deployment
 
-This is a static site. Connect the repository to a static hosting provider such as Vercel or GitHub Pages. The repository root is the site root; no framework build command or dependency installation is required.
+Connect the repository root directly to a static host such as GitHub Pages or Vercel. No build command or package install step is needed.
 
-## Demo and security limitations
+## Security & Demo Notes
 
-The included `mock-database.js` and authentication flow are demo implementations that store state in the browser (including `localStorage`). They are not production authentication, do not provide secure multi-user data isolation, and should not be used to protect real accounts or sensitive research. Replace them with a properly secured server-side authentication and database service before inviting real users.
-
-The API connection UI is client-side. Never place provider secrets in tracked source files or browser-delivered JavaScript. Use a server-side proxy and environment variables for real integrations.
-
-## Source
-
-Files are preserved from the supplied `Prism AI.zip` archive.
+- Client-side demo state (`localStorage` and mock data) is intended strictly for UI previews, not production authentication or multi-user isolation.
+- Never commit API keys or provider secrets into front-end files; handle real secrets server-side.
