@@ -1,5 +1,9 @@
 # Prism AI Website
 
+## Choose a preview
+
+This is the static landing-page and workspace preview repository. Serve it locally using [Quick Start](#quick-start). For the Windows applications, installation and current releases, start at [Prism AI](https://github.com/prismai-labs/Prism-Ai). The separate [web workspace](https://github.com/prismai-labs/pr) uses React and Vite.
+
 **Static landing page and browser workspace preview for Prism AI.**
 
 Built with semantic HTML, CSS, and vanilla JavaScript so you can inspect the landing page, sign-in view, and workspace layout with zero build step.
