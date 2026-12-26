@@ -1,25 +1,20 @@
 # Prism AI Website
 
-## Choose a preview
+![Prism AI site banner](banner.svg)
 
-This is the static landing-page and workspace preview repository. Serve it locally using [Quick Start](#quick-start). For the Windows applications, installation and current releases, start at [Prism AI](https://github.com/prismai-labs/Prism-Ai). The separate [web workspace](https://github.com/prismai-labs/pr) uses React and Vite.
+**A zero-build static preview of the Prism AI landing page and workspace.** The HTML, CSS and JavaScript can be served locally to inspect the pages or deployed to a static host.
 
-**Static landing page and browser workspace preview for Prism AI.**
+[Run locally](#quick-start) · [Page map](#explore-the-site) · [Deployment](#deployment) · [Prism AI for Windows](https://github.com/prismai-labs/Prism-Ai) · [Prism Docs](https://github.com/prismai-labs/prism-docs)
 
-Built with semantic HTML, CSS, and vanilla JavaScript so you can inspect the landing page, sign-in view, and workspace layout with zero build step.
+## Explore the site
 
-[Main Prism AI Repo](https://github.com/prismai-labs/Prism-Ai) · [Prism AI Labs Docs](https://github.com/prismai-labs/prism-docs) · [Prism Web Workspace (`pr`)](https://github.com/prismai-labs/pr)
-
----
-
-## Pages
-
-| File | Purpose |
+| Page | What to inspect |
 | --- | --- |
-| `index.html` | Primary landing page and product overview |
-| `login.html` | Interactive demo sign-in screen |
-| `workspace.html` | Interactive browser workspace preview |
-| `banner.svg` | Header brand artwork |
+| [Landing page](index.html) | Product positioning and entry points |
+| [Demo sign-in](login.html) | The interactive sign-in preview |
+| [Workspace](workspace.html) | Browser workspace layout and interactions |
+
+The site is a separate preview. For the packaged Windows applications and current release instructions, use the [Prism AI repository](https://github.com/prismai-labs/Prism-Ai). The [React web workspace](https://github.com/prismai-labs/pr) is maintained separately.
 
 ## Quick Start
 
